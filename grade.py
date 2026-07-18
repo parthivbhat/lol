@@ -12,3 +12,5 @@ else:
 
 
 #hi how are you!!!
+
+print("This is a simple grading program.")
