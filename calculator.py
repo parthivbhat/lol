@@ -16,4 +16,4 @@ print("its a meee blackyyy yyyyy ")
 print("Yake nan beduva??")
 
 
-#loo esto print beku 
+#howdhaaaaa
